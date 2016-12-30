@@ -87,3 +87,12 @@ Spell cards are found in the main deck.
 
 ---
 
+## Deck Limits
+
+Each player has 3 decks, the Main Deck, the Resource Deck, and the Construction Deck.
+
+The Main Deck must be at least 50 cards in size and has no maximum number of cards. Cards may be added up to 4 copies of each card. Cards included here are Creatures and Spells.
+
+The Resource Deck has no maximum or minimum size, and no copy limits on numbers of specific cards. Only Resource cards are found in this deck.
+
+The Construction Deck has no minimum size, and may at maximum be 20 cards. Cards may be used in multiples of up to 5 copies. Only Construction cards are found in this deck.
