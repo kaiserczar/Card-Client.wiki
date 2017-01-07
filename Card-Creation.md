@@ -29,10 +29,14 @@ Our old play split resources into Technological, Natural, and Magical *informal*
 
 ## Necessary information
 
-Creatures: Name, picture, effect or not, health, attack power, destruction power, structure cost.
+Creatures: Name, picture, effect or not, health, attack power, destruction power, structure cost, attributes or not.
 
-Construction: Name, picture, effect or not, health, attack power or not, structure points, resource cost.
+Construction: Name, picture, effect or not, health, attack power or not, structure points, resource cost, attributes or not.
 
 Resource: Name, picture, effect or not (for combo resources that may have a drawback).
 
 Spell: Name, picture, type (normal or reactionary), effect, structure cost.
+
+## Note on Attributes
+
+This is a later addition. Attributes are basically a "keyword" and come in 3 types: type (creatures: human, fire, dragon, etc.), archetype specific (so you can vary names within an archetype; this is useful to tie together constructions/creatures/Spells), or just funny commentary if you want. This allows the making of cards that say "When a card of X attribute does this, do this." Or, for making good archetype specific cards "Give all creatures with X-archetype-attribute 100 attack." This provides more flexibility in effects.
